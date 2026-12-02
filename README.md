@@ -74,3 +74,10 @@ python src/train_model.py
 
 ## Conclusion
 This project demonstrates how Simple Linear Regression can be used to understand relationships between house area and price and make basic predictions using Machine Learning.
+
+
+## Model Visualization
+
+The following graph shows the relationship between house area and predicted house price.
+
+![Linear Regression Graph](outputs/regression_plot.png)
